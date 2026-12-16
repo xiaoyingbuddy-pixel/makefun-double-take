@@ -1,0 +1,6 @@
+# local render scratch (headless Chrome profiles, staging PNGs, test scripts)
+_shots/
+# local hand-in output
+out/
+node_modules/
+*.tar.gz

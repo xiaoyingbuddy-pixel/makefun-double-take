@@ -1,0 +1,6 @@
+[
+  { "name": "1-bazaar-play.jpg", "query": "?shot=play2&seed=1" },
+  { "name": "2-observatory-play.jpg", "query": "?shot=observatory&seed=1" },
+  { "name": "3-tidepool-hint.jpg", "query": "?shot=tidepool&seed=1" },
+  { "name": "4-glasshouse-hint.jpg", "query": "?shot=hint&seed=1" }
+]
